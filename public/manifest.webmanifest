@@ -1,0 +1,13 @@
+{
+  "name": "St. X Basketball Stats",
+  "short_name": "St. X Stats",
+  "description": "Offline-ready basketball stats and live game entry for Saint Xavier High School.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f9f5",
+  "theme_color": "#12543f",
+  "icons": [
+    {"src":"/assets/basketball-gold.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}

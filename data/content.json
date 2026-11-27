@@ -1,0 +1,37 @@
+{
+  "season": "2026–27",
+  "site": {
+    "title": "TeamDesk Basketball",
+    "subtitle": "",
+    "showHeroPhoto": false,
+    "heroPhotoPosition": {
+      "x": 50,
+      "y": 55,
+      "scale": 1.15
+    },
+    "showSeasonNote": false,
+    "announcement": "",
+    "playerStatWidgets": [],
+    "enabledPages": {
+      "overview": true,
+      "players": true,
+      "team": true,
+      "history": true,
+      "staff": true
+    }
+  },
+  "players": [],
+  "games": [],
+  "deflections": [],
+  "gameDeflections": [],
+  "history": [],
+  "sources": [],
+  "scheduleVersion": 1,
+  "historyEras": [],
+  "staff": [],
+  "programContentVersion": 1,
+  "championshipGames": [],
+  "playerSpotlights": [],
+  "opponentTeams": [],
+  "collegeAlumni": []
+}
